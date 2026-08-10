@@ -1,0 +1,108 @@
+=================================
+     STUDENT MANAGEMENT SYSTEM
+=================================
+
+1. Add Student
+2. Search Student
+3. Display All Students
+4. Delete Student
+5. Student Count
+6. Exit
+
+Enter your choice: 1
+
+Enter Student ID: 101
+Enter Student Name: Rahul
+Enter Department: ECE
+Enter Age: 20
+Enter Subject 1 Marks: 80
+Enter Subject 2 Marks: 85
+Enter Subject 3 Marks: 90
+
+Student added successfully.
+
+
+=================================
+     STUDENT MANAGEMENT SYSTEM
+=================================
+
+Enter your choice: 1
+
+Enter Student ID: 102
+Enter Student Name: Priya
+Enter Department: ECE
+Enter Age: 20
+Enter Subject 1 Marks: 90
+Enter Subject 2 Marks: 95
+Enter Subject 3 Marks: 92
+
+Student added successfully.
+
+
+=================================
+     STUDENT MANAGEMENT SYSTEM
+=================================
+
+Enter your choice: 3
+
+--------------------------------
+Student ID   : 101
+Name         : Rahul
+Department   : ECE
+Age          : 20
+Average      : 85.00
+Grade        : B
+
+--------------------------------
+Student ID   : 102
+Name         : Priya
+Department   : ECE
+Age          : 20
+Average      : 92.33
+Grade        : A
+
+
+=================================
+     STUDENT MANAGEMENT SYSTEM
+=================================
+
+Enter your choice: 5
+
+Total Students: 2
+
+
+=================================
+     STUDENT MANAGEMENT SYSTEM
+=================================
+
+Enter your choice: 2
+
+Enter Student ID to search: 101
+
+--------------------------------
+Student ID   : 101
+Name         : Rahul
+Department   : ECE
+Age          : 20
+Average      : 85.00
+Grade        : B
+
+
+=================================
+     STUDENT MANAGEMENT SYSTEM
+=================================
+
+Enter your choice: 4
+
+Enter Student ID to delete: 102
+
+Student deleted successfully.
+
+
+=================================
+     STUDENT MANAGEMENT SYSTEM
+=================================
+
+Enter your choice: 6
+
+Exiting Student Management System...
